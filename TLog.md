@@ -9,4 +9,4 @@ This sends an error message to the console.
 ## `function TLogging:fatal(msg, cfrom)`
 This sends a fatal error to the console, stopping your program.
 ## `function TLogging:assert(msg,val, cfrom)`
-This only sends a fatal error and stops the program ONLY IF `val` isn't a true statement. For example, if you passed in `1 == 0` to the `val` variable, it would stop your program.
+This only sends a fatal error and stops the program ONLY IF `val` isn't a true statement. For example, if you passed in `1 == 0` to the `val` variable, it would stop your program. But that wouldn't happen if you passed in `1 == 1` instead.
