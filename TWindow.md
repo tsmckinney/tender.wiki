@@ -1,5 +1,5 @@
 # TWindow
-This is how Tender controls the window.
+This is how Tender controls the game window.
 
 ## `function TWindow:new(name)`
 Sets up the window. By default, the window name is "Tender_App," but you can change it to something else using the `name` variable. It sets the window size to about half of your desktop's dimensions.
