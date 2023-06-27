@@ -1,7 +1,6 @@
 # Welcome to the Tender wiki!
 
-Tender is a simple game engine building off of Love2D that turns everything into building blocks.
-It has objects (coming soon), things the objects do (also coming soon), and the connections between (ALSO coming soon).
+Tender is a very simple and portable game engine that's hackable (in terms of "You can edit the engine code to help you make your game") and easy to use.
 
-## Rules for adjustments
-* When making huge changes, just fork the repo. (And by "fork the repo", I mean "stick a fork in the repo." Nope. Just kidding!)
+## Important notice
+Like the engine itself, this wiki is a work in progress and can change over time. Some data might be incorrect, so you're more than welcome to contribute to this wiki if you so choose.
