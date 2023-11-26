@@ -4,6 +4,7 @@ This is the main engine file.
 Sets up Tender, setting the window name to the 'name' variable.
 ### Settings
 These are custom arguments for Tender. Currently, the only variable is 'settings.grid', which enables the grid.
+
 ##'function Tender:update(dt)'
 Updates the game. Called once per frame in the update function.
 ##'function Tender:draw()'
