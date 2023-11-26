@@ -1,4 +1,4 @@
-# TLog
+# TLogging
 This is Tender's personal logging engine.
 ## `function TLogging:info(msg, cfrom)`
 This sends an info message to the console. By the way, messages are formatted like this: `[Tender.[logStatus] (today's date), Called from (wherever you called the function from)] (whatever you want to say)`
