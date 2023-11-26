@@ -1,10 +1,10 @@
 # Tender
 This is the main engine file.
-## 'function Tender:new(name, settings)'
-Sets up Tender, setting the window name to the 'name' variable. 'settings.grid' enables the grid.
-## 'function Tender:update(dt)'
+## `function Tender:new(name, settings)`
+Sets up Tender, setting the window name to the 'name' variable. `settings.grid` enables the debug grid.
+## `function Tender:update(dt)`
 Updates the game. Called once per frame in the update function.
-## 'function Tender:draw()'
+## `function Tender:draw()`
 Draws the game to the window.
-## 'function Tender:quit()'
+## `function Tender:quit()`
 Exits the game.
